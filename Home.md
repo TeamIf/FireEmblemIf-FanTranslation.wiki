@@ -6,3 +6,5 @@ Every translation patch is applied differently, and for users who haven't applie
 
 ### Guides
 [Applying patch using the provided patcher](https://github.com/ShadySheikah/FireEmblemIf-FanTranslation/wiki/Using-the-Provided-Patcher)
+
+[Getting Invisible Kingdom, other DLC to work on out-of-region consoles](https://github.com/TeamIf/FireEmblemIf-FanTranslation/wiki/Enabling-DLC)
