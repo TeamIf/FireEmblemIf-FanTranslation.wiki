@@ -16,6 +16,8 @@ If you have Luma3DS, its region emulation feature makes the process incredibly s
 
 If you play a lot of out-of-region games with DLC, you can simplify the process even more with a locale switcher you can find with a quick Google search.
 
+**The above instructions apply to Luma3DS 6.6.** If you're using the nightly builds, instead of `\luma\locales\titleid.txt`, the file structure should be `\luma\titles\titleid\locale.txt` with "JPN JP" written inside locale.txt. Right now, this only applies to the nightly builds; when 6.7 is officially released, this guide will be updated to reflect the changes.
+
 ***
 
 ### Using NTR CFW
