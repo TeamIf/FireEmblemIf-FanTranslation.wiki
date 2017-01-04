@@ -8,7 +8,7 @@ To use the patch, you'll need the following things:
 * A copy of the patch files, downloaded from the appropriate location
 
 ## Acquiring Xorpads
-Once you've got CFW set up, you'll need to acquire Xorpads to decrypt your ROM before you can run the patcher. It's recommended to use [Decrypt9](https://github.com/d0k3/Decrypt9WIP/releases/) to generate them.
+Once you've got CFW set up, you'll need to acquire Xorpads to decrypt your ROM before you can run the patcher. For this guide, we're using [Decrypt9](https://github.com/d0k3/Decrypt9WIP/releases/) to generate them.
 
 Be sure that you have Python 2.7 installed on your PC before continuing! Drag and drop your dumped .3ds-file on ncchinfo_gen.py. Now you should find a "ncchinfo.bin" in the directory with ncchinfo_gen.py. Copy this file to your SD card into the Decrypt9 working directory (normally "SD:\files9). Put your SD card back into your 3DS and start Decrypt9 to create the XORPADs.
 
