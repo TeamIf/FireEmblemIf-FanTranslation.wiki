@@ -3,6 +3,7 @@
 To use the patch, you'll need the following things:
 
 * Python 2.7 should be installed on your PC!
+* [ncch_gen.py](https://github.com/ihaveamac/3DS-rom-tools/blob/master/ncchinfo_gen/ncchinfo_gen.py) script file
 * A 3DS on custom firmware (CFW) or with Homebrew Launcher, and Decrypt9
 * A legally-obtained physical copy of Fire Emblem If: Anya Okoku/Byakuya Okoku/Special Edition
 * A copy of the patch files, downloaded from the appropriate location
