@@ -4,13 +4,16 @@ To use the patch, you'll need the following things:
 * Python 2.7 should be installed on your PC!
 * [ncch_gen.py](https://github.com/ihaveamac/3DS-rom-tools/blob/master/ncchinfo_gen/ncchinfo_gen.py) script file
 * A 3DS on custom firmware (CFW) or with Homebrew Launcher, and Decrypt9
+* slot0x25KeyX.bin or aeskeydb.bin, both of which we cannot provide
 * A legally-obtained physical copy of Fire Emblem If: Anya Okoku/Byakuya Okoku/Special Edition
 * A copy of the patch files, downloaded from the appropriate location
 
 ## Preparing the Game
 Before we can do anything, we need to create a backup of our game. We can do this easily through [Decrypt9](https://github.com/d0k3/Decrypt9WIP/releases/). To dump your game, make sure it's inserted in the 3DS, and with Decrypt9 open, select `Gamecart Dumper Options` and then `Dump Cart (full)`.
 
-Once you've got your .3ds ROM file, you'll need to acquire the Xorpads required to decrypt it before you can run the patcher. **Be sure that you have Python 2.7 installed on your PC before continuing!** Drag and drop your dumped .3ds-file into the same directory you have ncchinfo_gen.py. Open up a command prompt, point it to that directory (for example, `cd c:\Users\User\Folder`), and type `ncchinfo_gen.py Game-Title-Here.3ds`. Now you should find a "ncchinfo.bin" inside the directory, as well. Copy this file to your SD card into the Decrypt9 working directory (normally "SD:\files9). Put your SD card back into your 3DS and start Decrypt9 to create the XORPADs.
+Once you've got your .3ds ROM file, you'll need to acquire the Xorpads required to decrypt it before you can run the patcher. **Be sure that you have Python 2.7 installed on your PC before continuing!** Drag and drop your dumped .3ds-file into the same directory you have ncchinfo_gen.py. Open up a command prompt, point it to that directory (for example, `cd c:\Users\User\Folder`), and type `ncchinfo_gen.py Game-Title-Here.3ds`. Now you should find a "ncchinfo.bin" inside the directory, as well.
+
+Copy this file to your SD card into the Decrypt9 working directory (normally "SD:\files9), along with the dumped game and either slot0x25KeyX.bin or aeskeydb.bin. Put your SD card back into your 3DS and start Decrypt9 to create the Xorpads.
 
 ## Patching the Game
 Once you've dumped your Xorpads, place them in a sub-folder called "Xorpads" with the patcher executable, and then extract the patch zip's contents to the same folder as the executable. Your folder should look something like this:
