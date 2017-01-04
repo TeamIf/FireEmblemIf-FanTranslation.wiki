@@ -4,7 +4,7 @@ To use the patch, you'll need the following things:
 
 * Python 2.7 should be installed on your PC!
 * A 3DS on custom firmware or with Homebrew Laucher and HANS installed
-* A .3ds file copy of the ROM for Fire Emblem: If Special Edition/Black Kingdom/White Kingdom dumped from a retail cartridge
+* A .3ds file copy of the ROM for Fire Emblem: If Special Edition/Anya Okoku/Byakuya Okoku dumped from a retail cartridge
 * A copy of the patch files, downloaded from the appropriate location
 
 ## Acquiring Xorpads
