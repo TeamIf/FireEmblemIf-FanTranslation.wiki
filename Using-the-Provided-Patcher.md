@@ -1,5 +1,5 @@
 # Applying the Patch Using the Provided Patcher
-### Written by Cellenseres
+### Written by SciresM
 To use the patch, you'll need the following things:
 
 * Python 2.7 should be installed on your PC!
