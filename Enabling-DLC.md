@@ -3,7 +3,7 @@ If you're using a non-Japanese 3DS with custom firmware (CFW) to play _Fire Embl
 
 **This guide assumes you have already installed the DLC on your device. We can't help you obtain them. This also assumes you're on CFW; if you're using HANS, this guide isn't for you.**
 
-### Using Luma3DS
+## Using Luma3DS
 If you have Luma3DS, its region emulation feature makes the process incredibly simple.
 
 1. With the 3Ds powered off, press and hold Select, then press the power button. Keep Select held until Luma's config menu appears.
@@ -18,9 +18,7 @@ If you play a lot of out-of-region games with DLC, you can simplify the process 
 
 **The above instructions apply to Luma3DS 6.6.** If you're using the nightly builds, instead of `\luma\locales\titleid.txt`, the file structure should be `\luma\titles\titleid\locale.txt` with "JPN JP" written inside locale.txt. Right now, this only applies to the nightly builds; when 6.7 is officially released, this guide will be updated to reflect the changes.
 
-***
-
-### Using NTR CFW
+## Using NTR CFW
 
 If you're using another firmware, you can get DLC working with an NTR plugin. For more information on what NTR CFW is, [check out this handy guide](https://www.reddit.com/r/3dshacks/comments/4kfqv0/guide_how_to_installuse_ntr_cfw_cheatsreal_time/). Many of the steps mentioned here are discussed there, as well.
 
