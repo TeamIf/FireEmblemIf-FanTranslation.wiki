@@ -7,7 +7,7 @@ If you're using a non-Japanese 3DS with custom firmware (CFW) to play _Fire Embl
 If you have Luma3DS, its region emulation feature makes the process incredibly simple.
 
 1. With the 3Ds powered off, press and hold Select, then press the power button. Keep Select held until Luma's config menu appears.
-2. Check the option **Enable region/language emu. and ext. .code**.
+2. Check the option **Enable patching**.
 3. On your SD card, make a new folder in `luma` and name it `titles`.
 4. Inside `titles`, create another folder and name it after the titleid of the base game version you have installed:
   * `000400000012DC00` for Byakuya Oukoku/Hoshido
@@ -16,7 +16,7 @@ If you have Luma3DS, its region emulation feature makes the process incredibly s
 5. Inside that folder, create a text file named `locale.txt`. Open it up and type `JPN JP`. Save and close.
 6. Pop the SD card back into your 3DS and you should now be able to access your installed DLC.
 
-**The above instructions apply to Luma3DS 7.0 and above** If you're using 6.6 or earlier and cannot update, instead of `\luma\titles\titleid\locale.txt`, use the file structure `\luma\locales\titleid.txt` with "JPN JP" written inside titleid.txt.
+**The above instructions apply to Luma3DS 7.0 and above!** If you're using 6.6 or earlier and cannot update, instead of `\luma\titles\titleid\locale.txt`, use the file structure `\luma\locales\titleid.txt` with "JPN JP" written inside titleid.txt. The option to check in Luma's config menu will be called **Enable region/language emu. and ext. .code**.
 
 ## Using NTR CFW
 
