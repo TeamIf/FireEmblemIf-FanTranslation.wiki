@@ -1,4 +1,6 @@
-# Applying the Patch Using the Provided Patcher
+# Applying the Patch Using the Provided Patcher (Outdated)
+**As of June 25, we bundle the patch with a new patching program. The following is for our previous patcher that's bundled with versions 4.1 and below.**
+
 To use the patch, you'll need the following things:
 
 * Python 2.7 should be installed on your PC!
