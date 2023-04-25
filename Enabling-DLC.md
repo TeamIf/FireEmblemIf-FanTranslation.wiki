@@ -1,7 +1,7 @@
 # Enabling Out-of-Region DLC using CFW
-If you're using a non-Japanese 3DS with custom firmware (CFW) to play _Fire Emblem If_ and attempt to use DLC (like Invisible Kingdom), you'll likely find that the game completely ignores the new content. Luckily, it's not too difficult to get it working, although the steps differ depending on your CFW setup.
+If you're using a non-Japanese 3DS with custom firmware (CFW) to play _Fire Emblem If_ and attempt to use DLC (like Invisible Kingdom), you'll likely find that the game completely ignores the new content. Luckily, it's not too difficult to get it working, although the steps differ depending on your setup.
 
-**This guide assumes you have already installed the DLC on your device. We can't help you obtain them. This also assumes you're on CFW; if you're using HANS, this guide isn't for you.**
+**This guide assumes you have already installed the patched DLC on your device. We can't help you obtain the DLC. You must also already be on CFW.**
 
 ## Using Luma3DS
 If you have Luma3DS, its region emulation feature makes the process incredibly simple.
